@@ -13,4 +13,4 @@ nic = None
 
 print(type(cena))     # <class 'float'>
 print(type(aktivni))  # <class 'bool'>
-print(type(nic))      # <class 'NoneType'>
+print(type(nic))      # <class 'NoneType'>j
