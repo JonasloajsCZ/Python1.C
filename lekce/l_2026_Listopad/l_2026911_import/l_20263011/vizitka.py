@@ -1,7 +1,7 @@
 # Vizitka
 jmeno = input("Zadejte Jmeno:").strip()
-prijmeni = input("Zadejte příjmení").strip()
-trida = input ("Zadejte třídu").strip().upper()
+prijmeni = input("Zadejte příjmení:").strip()
+trida = input ("Zadejte třídu:").strip().upper()
 
 cele_jmeno_velke = f"{jmeno} {prijmeni}".upper() 
 login = f"{prijmeni.lower()}.{jmeno.lower()}"
